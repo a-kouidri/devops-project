@@ -1,5 +1,7 @@
 # TP6 Answers
 
+**Team members:** TIACHTINE Safa, KOUIDRI Aicha, HAMAMI Soundes Asma
+
 ## Exercise 1
 
 (a) The SBOM contains 126 SPDX package entries. Syft reports 13 `binary`, 87 `deb`, and 25 `python` artifacts; `requirements.txt` contains 7 non-comment entries. The type counts total 125 because the SBOM also includes the container image itself.
